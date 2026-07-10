@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.9286,
+  "precision": 0.9287,
+  "recall": 0.9286,
+  "f1": 0.9286,
+  "confusion_matrix": [
+    [
+      587,
+      39
+    ],
+    [
+      51,
+      583
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n        FAKE       0.92      0.94      0.93       626\n        REAL       0.94      0.92      0.93       634\n\n    accuracy                           0.93      1260\n   macro avg       0.93      0.93      0.93      1260\nweighted avg       0.93      0.93      0.93      1260\n",
+  "train_size": 5039,
+  "test_size": 1260,
+  "model_type": "TF-IDF + Logistic Regression",
+  "training_date": "2026-07-10T05:32:35.904803+00:00"
+}
